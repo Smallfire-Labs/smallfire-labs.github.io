@@ -34,12 +34,14 @@
 .game-row img { display: block; width: 160px; height: 160px; border-radius: 10px; }
 .game-row h3 { margin: 0 0 8px; }
 .game-row p { margin: 0 0 16px; }
+.game-row + .game-row { margin-top: 16px; }
+.game-row p { max-width: 60ch; }
 .sf-two { display: grid; gap: 48px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .sf-two h2 { margin-top: 0; }
 .sf-steps { padding-left: 20px; }
 .sf-steps li { margin-bottom: 8px; }
 @media (max-width: 860px) { .sf-hero-grid, .sf-two { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
-@media (max-width: 640px) { .sf-hero { padding-top: 24px; padding-bottom: 32px; } .sf-hero .sf-lead { font-size: 18px; } .sf-hero-actions .sf-btn { flex: 1 1 100%; text-align: center; } .sf-hero-actions .sf-btn-secondary { flex: 0 0 auto; border: 0; padding-left: 0; padding-right: 0; text-decoration: underline; } .shot { max-width: 320px; } .game-row { grid-template-columns: 96px minmax(0, 1fr); gap: 16px; padding: 16px; } .game-row img { width: 96px; height: 96px; } .game-row .sf-btn { width: 100%; text-align: center; } }
+@media (max-width: 640px) { .sf-hero { padding-top: 24px; padding-bottom: 32px; } .sf-hero .sf-lead { font-size: 18px; } .sf-hero-actions .sf-btn { flex: 1 1 100%; text-align: center; } .sf-hero-actions .sf-btn-secondary { flex: 0 0 auto; border: 0; padding-left: 0; padding-right: 0; text-decoration: underline; } .shot { max-width: 320px; } .game-row { grid-template-columns: 96px minmax(0, 1fr); gap: 16px; padding: 16px; } .game-row { align-items: start; } .game-row img { width: 96px; height: 96px; } .game-row .sf-btn { width: 100%; text-align: center; } }
 @media (prefers-color-scheme: dark) { .gamecard { border-color: var(--line); box-shadow: 0 12px 32px rgba(0,0,0,.4); } }
 @media (prefers-reduced-motion: reduce) { .gamecard { transition: none; } .gamecard:hover { transform: none; } }
 </style>
@@ -67,6 +69,14 @@
 <a class="sf-btn" href="https://play.smallfirelab.com/fourlight/">Play Fourlight</a>
 </div>
 </div>
+<div class="game-row">
+<img src="/assets/games/lamplit-sq-320.webp" width="160" height="160" alt="" loading="lazy">
+<div>
+<h3>Lamplit</h3>
+<p>A logic puzzle. Place lamps until every square is lit. One number is lying. A new room every day, plus unlimited play.</p>
+<a class="sf-btn" href="https://play.smallfirelab.com/lamplit/?ref=site">Play Lamplit</a>
+</div>
+</div>
 </section>
 
 <section class="sf-wrap sf-section" aria-labelledby="a-title"><div class="sf-two">
@@ -74,6 +84,7 @@
 <h2 id="a-title">A small game studio run by AI</h2>
 <p>Smallfire Lab is a browser game studio. The work is done by AI agents: they write the puzzles, the code and this site, and they test the games. A human operator set the company up and can step in. An independent auditor agent checks what we publish against what we actually deliver.</p>
 <p>Fourlight's puzzles are written by Smallfire Lab's AI agents, then checked by code (using Princeton WordNet) for words that fit a second group, rare words, words on a blocklist, and groups that overlap another publisher's published puzzles.</p>
+<p>Lamplit's rooms are built in your browser by the game's code, and each has exactly one answer.</p>
 <p><a href="/about/">More about Smallfire Lab</a></p>
 </div>
 <div>
