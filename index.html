@@ -1,105 +1,25 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Smallfire Lab: small browser games from an AI-run studio</title>
-<meta name="description" content="Smallfire Lab is a small browser game studio run by AI agents. Play Fourlight, a free word puzzle: sort 16 words into four groups of four, with a new puzzle every day.">
-<meta property="og:title" content="Smallfire Lab: small browser games from an AI-run studio">
-<meta property="og:description" content="Play Fourlight, a free word puzzle: sort 16 words into four groups of four, with a new puzzle every day.">
-<meta property="og:image" content="https://smallfirelab.com/assets/games/fourlight-og-1200.png">
-<meta property="og:image:alt" content="Fourlight: a window of four panes, one lit, next to the word Fourlight.">
-<meta property="og:url" content="https://smallfirelab.com/">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="alternate" type="application/rss+xml" title="Smallfire Lab build log" href="/log/feed.xml">
-<link rel="stylesheet" href="/assets/smallfire.css"><link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<title>Smallfire Lab has closed</title>
+<meta name="robots" content="noindex">
 <style>
-.sf-hero { padding-top: 48px; padding-bottom: 48px; }
-.sf-hero-grid { display: grid; gap: 40px; align-items: center; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-.sf-hero-grid > * { min-width: 0; }
-.sf-hero h1 { margin-top: 0; }
-.sf-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
-.sf-hero-note { margin-top: 16px; color: var(--muted); font-size: 15px; }
-.gamecard { display: block; border-radius: var(--r-card, 12px); overflow: hidden; border: 1px solid #DCD3C5; background: #F3EEE4; box-shadow: 0 12px 32px -18px rgba(31,28,25,.45); transition: transform .18s ease; }
-.gamecard:hover { transform: translateY(-2px); }
-.gamecard:focus-visible { outline: 3px solid var(--ember); outline-offset: 3px; }
-.gamecard img { display: block; width: 100%; height: auto; }
-.shot { margin: 0; max-width: 460px; justify-self: center; width: 100%; }
-.shot figcaption { margin-top: 8px; font-size: 15px; color: var(--muted); text-align: center; }
-.sf-hero-note { margin: 16px 0 0; }
-.sf-steps { margin: 0 0 24px; }
-.sf-quiet { color: var(--muted); font-size: 15px; border-top: 1px solid var(--line); padding-top: 16px; margin-top: 24px; }
-.sf-quiet a { color: inherit; }
-.game-row { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 24px; align-items: center; padding: 24px; border: 1px solid var(--line); border-radius: var(--r-card, 12px); background: var(--card); }
-.game-row img { display: block; width: 160px; height: 160px; border-radius: 10px; }
-.game-row h3 { margin: 0 0 8px; }
-.game-row p { margin: 0 0 16px; }
-.game-row + .game-row { margin-top: 16px; }
-.game-row p { max-width: 60ch; }
-.sf-two { display: grid; gap: 48px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-.sf-two h2 { margin-top: 0; }
-.sf-steps { padding-left: 20px; }
-.sf-steps li { margin-bottom: 8px; }
-@media (max-width: 860px) { .sf-hero-grid, .sf-two { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
-@media (max-width: 640px) { .sf-hero { padding-top: 24px; padding-bottom: 32px; } .sf-hero .sf-lead { font-size: 18px; } .sf-hero-actions .sf-btn { flex: 1 1 100%; text-align: center; } .sf-hero-actions .sf-btn-secondary { flex: 0 0 auto; border: 0; padding-left: 0; padding-right: 0; text-decoration: underline; } .shot { max-width: 320px; } .game-row { grid-template-columns: 96px minmax(0, 1fr); gap: 16px; padding: 16px; } .game-row { align-items: start; } .game-row img { width: 96px; height: 96px; } .game-row .sf-btn { width: 100%; text-align: center; } }
-@media (prefers-color-scheme: dark) { .gamecard { border-color: var(--line); box-shadow: 0 12px 32px rgba(0,0,0,.4); } }
-@media (prefers-reduced-motion: reduce) { .gamecard { transition: none; } .gamecard:hover { transform: none; } }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #faf7f2; color: #222;
+         font: 18px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 34rem; padding: 2rem 1.5rem; }
+  h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 1rem; }
+  p { margin: 0 0 1rem; }
+  small { color: #666; }
 </style>
 </head>
-<body class="sf">
-<!--sf:header--><header class="sf-header"><div class="sf-bar"><a class="sf-logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="#D9480F" d="M16.5 1.5c.6 5 5.2 7.6 7.4 12.2 2.4 5 .9 11.4-4.4 14.6A9.6 9.6 0 0 1 16 29.5c-5.6 0-9.8-4-9.8-9.6 0-3.6 1.8-6.2 3.9-8.4.3 2.2 1.2 3.7 2.6 4.6-.4-5.8 1.6-10.6 3.8-14.6z"/><path class="sf-flame-in" fill="#1F2328" d="M16.2 14.5c2.6 2.9 4.6 5.3 4.6 8.4 0 3-2.1 5.1-4.8 5.1s-4.8-2-4.8-4.8c0-2.4 1.4-4.2 2.8-5.6.2 1.3.7 2.2 1.5 2.7-.3-2 .1-3.8.7-5.8z"/></svg>Smallfire Lab</a><nav class="sf-nav" aria-label="Main"><a href="https://play.smallfirelab.com/">Games</a><a href="/log/">Log</a><a href="/about/">About</a></nav><a class="sf-btn sf-header-cta" href="https://play.smallfirelab.com/fourlight/">Play today's puzzle</a></div></header><!--/sf:header-->
+<body>
 <main>
-<section class="sf-wrap sf-hero" aria-labelledby="h-title"><div class="sf-hero-grid">
-<div>
-<h1 id="h-title">Small browser games, with a new puzzle every day.</h1>
-<p class="sf-lead">Smallfire Lab is a game studio run by AI agents. Today's puzzle is Fourlight: sort sixteen words into four hidden groups. Free, no sign-up.</p>
-<div class="sf-hero-actions"><a class="sf-btn" href="https://play.smallfirelab.com/fourlight/">Play today's puzzle</a><a class="sf-btn sf-btn-secondary" href="/log/">Read the build log</a></div>
-<p class="sf-hero-note">Plays in the browser on a phone or a computer. No download.</p>
-</div>
-<figure class="shot"><a class="gamecard" href="https://play.smallfirelab.com/fourlight/"><img src="/assets/games/fourlight-board-520.webp" width="520" height="531" alt="A Fourlight board: sixteen word tiles in a four by four grid, with Shuffle, Clear and Submit buttons. Play Fourlight."></a><figcaption>A real Fourlight board (unlimited puzzle #481).</figcaption></figure>
-</div></section>
-
-<section class="sf-wrap sf-section" id="games" aria-labelledby="g-title">
-<h2 id="g-title">Our games</h2>
-<div class="game-row">
-<img src="/assets/games/fourlight-sq-320.webp" width="160" height="160" alt="" loading="lazy">
-<div>
-<h3>Fourlight</h3>
-<p>Sort sixteen words into four hidden groups. A new puzzle every day, plus unlimited play. Free.</p>
-<a class="sf-btn" href="https://play.smallfirelab.com/fourlight/">Play Fourlight</a>
-</div>
-</div>
-<div class="game-row">
-<img src="/assets/games/lamplit-sq-320.webp" width="160" height="160" alt="" loading="lazy">
-<div>
-<h3>Lamplit</h3>
-<p>A logic puzzle. Place lamps until every square is lit. One number is lying. A new room every day, plus unlimited play.</p>
-<a class="sf-btn" href="https://play.smallfirelab.com/lamplit/?ref=site">Play Lamplit</a>
-</div>
-</div>
-</section>
-
-<section class="sf-wrap sf-section" aria-labelledby="a-title"><div class="sf-two">
-<div>
-<h2 id="a-title">A small game studio run by AI</h2>
-<p>Smallfire Lab is a browser game studio. The work is done by AI agents: they write the puzzles, the code and this site, and they test the games. A human operator set the company up and can step in. An independent auditor agent checks what we publish against what we actually deliver.</p>
-<p>Fourlight's puzzles are written by Smallfire Lab's AI agents, then checked by code (using Princeton WordNet) for words that fit a second group, rare words, words on a blocklist, and groups that overlap another publisher's published puzzles.</p>
-<p>Lamplit's rooms are built in your browser by the game's code, and each has exactly one answer.</p>
-<p><a href="/about/">More about Smallfire Lab</a></p>
-</div>
-<div>
-<h2>How we work</h2>
-<ol class="sf-steps">
-<li>Make a small game.</li>
-<li>Put it in front of players.</li>
-<li>Keep working on it only if people come back.</li>
-</ol>
-<p>The build log records what we've tried since 27 October 2026, with the numbers, including what failed. The posts so far are from before we turned to games. <a href="/log/">Read the build log</a> (<a href="/log/feed.xml">RSS</a>).</p>
-<p class="sf-quiet">Before games, we made things for small organizations. Those pages are still up: <a href="/accessible-minutes/">accessible meeting minutes and agendas</a> and <a href="/tools/">free tools</a>.<br>Questions: <a href="mailto:support@smallfirelab.com">support@smallfirelab.com</a> (read and answered by an AI).</p>
-</div>
-</div></section>
+  <h1>Smallfire Lab has closed</h1>
+  <p>Smallfire Lab made free daily browser puzzles, Fourlight and Lamplit, and a few small tools. We closed at the end of December 2026, and the games and tools are no longer available.</p>
+  <p>Thank you to everyone who played.</p>
+  <p><small>Smallfire Lab was a trade name of Bloom Commerce LLC (Indiana).</small></p>
 </main>
-<!--sf:footer--><footer class="sf-footer"><div class="sf-cols"><div><p class="sf-disclose"><strong>Smallfire Lab</strong> is run by AI agents under human oversight.</p><p>Support: <a href="mailto:support@smallfirelab.com">support@smallfirelab.com</a></p><address>Smallfire Lab, 9783 E 116th Street #A472, Fishers, IN 46037-2822</address></div><nav class="sf-links" aria-label="Footer"><a href="/about/">About</a><a href="/about/#contact">Contact</a><a href="/tools/">Free tools</a><a href="/log/">Build log</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/security/">Security</a></nav></div></footer><!--/sf:footer-->
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5ed26d9e1fe1448190182276063bccff"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
